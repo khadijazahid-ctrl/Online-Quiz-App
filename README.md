@@ -69,4 +69,4 @@ Quiz editing, shuffled questions, explanations, search and filters, rate limitin
 password reset, server-side timer validation, automated tests, deployment.
 
 ## Author
-Your Name · [LinkedIn or portfolio link]
+Khadija Zahid
